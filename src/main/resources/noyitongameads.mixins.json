@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.wanying.noyitongameads.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "plugin": "com.wanying.noyitongameads.NoyitonMixinPlugin",
+  "mixins": [],
+  "client": [
+    "RegionDetectorMixin",
+    "HostingPackageMixin",
+    "TabNavigationBarBuilderGuardMixin",
+    "SelectWorldScreenGuardMixin",
+    "ServerSelectionListGuardMixin",
+    "CreateWorldScreenGuardMixin",
+    "TabButtonGuardMixin"
+  ],
+  "injectors": { "defaultRequire": 0 }
+}
